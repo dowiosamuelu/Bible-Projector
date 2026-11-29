@@ -327,7 +327,7 @@ document.getElementById("view_button").addEventListener("click", function() {
 const url = 'https://bible.fhl.net/json/qb.php';
 
 function api_getallsec(book, chap){
-    const params = { chineses:book, chap: chap, strong: 0, gb: 0, };
+    const params = { version: 'unv', chineses:book, chap: chap, strong: 0, gb: 0, };
     const queryString = Object.keys(params).map(key => key + '=' + params[key]).join('&');
     const requestUrl = url + '?' + queryString;
     var allsec = [];

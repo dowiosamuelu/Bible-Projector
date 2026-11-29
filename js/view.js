@@ -219,7 +219,7 @@ if (!window.screenTop && !window.screenY){
 // common function
 // API
 function api_getsec(book, chap, interval){
-    const params = { chineses:book, chap: chap, sec: interval, strong: 0, gb: 0, };
+    const params = { version: 'unv', chineses:book, chap: chap, sec: interval, strong: 0, gb: 0, };
     const queryString = Object.keys(params).map(key => key + '=' + params[key]).join('&');
     const requestUrl = url + '?' + queryString;
     var secs = [];
